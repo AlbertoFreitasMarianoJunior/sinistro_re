@@ -1,0 +1,13 @@
+[
+  {
+    "customer_id": "CUST-MOCK-001",
+    "preferred_channel": "chat",
+    "synthetic": true
+  },
+  {
+    "customer_id": "CUST-MOCK-002",
+    "preferred_channel": "whatsapp",
+    "synthetic": true
+  }
+]
+

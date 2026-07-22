@@ -1,0 +1,19 @@
+[
+  {
+    "customer_id": "CUST-MOCK-001",
+    "policy_id": "POL-MOCK-001",
+    "product_code": "RE-MOCK",
+    "status": "active",
+    "coverage_codes": ["RE-102"],
+    "synthetic": true
+  },
+  {
+    "customer_id": "CUST-MOCK-002",
+    "policy_id": "POL-MOCK-002",
+    "product_code": "RE-MOCK",
+    "status": "active",
+    "coverage_codes": [],
+    "synthetic": true
+  }
+]
+

@@ -1,0 +1,45 @@
+[
+  {
+    "evidence_id": "MOCK-RE-102-001",
+    "product_code": "RE-MOCK",
+    "coverage_code": "RE-102",
+    "coverage_name": "Danos Elétricos",
+    "rule_version": "mock-v1",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "source_document": "Matriz sintética de testes",
+    "source_section": "danos-eletricos",
+    "keywords": ["queimou", "surto", "queda de energia", "retorno de energia"],
+    "rule_text": "REGRA FICTÍCIA PARA TESTE. Não representa condição real da Porto.",
+    "synthetic": true
+  },
+  {
+    "evidence_id": "MOCK-RE-AST-001",
+    "product_code": "RE-MOCK",
+    "coverage_code": "RE-AST",
+    "coverage_name": "Assistência para Conserto",
+    "rule_version": "mock-v1",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "source_document": "Matriz sintética de testes",
+    "source_section": "assistencia",
+    "keywords": ["parou", "defeito", "conserto", "sem queda de energia"],
+    "rule_text": "REGRA FICTÍCIA PARA TESTE. Não representa condição real da Porto.",
+    "synthetic": true
+  },
+  {
+    "evidence_id": "MOCK-RE-ALG-001",
+    "product_code": "RE-MOCK",
+    "coverage_code": "RE-ALG",
+    "coverage_name": "Entrada de Água/Alagamento",
+    "rule_version": "mock-v1",
+    "effective_from": "2026-01-01",
+    "effective_to": null,
+    "source_document": "Matriz sintética de testes",
+    "source_section": "alagamento",
+    "keywords": ["alagamento", "entrada de água", "inundação"],
+    "rule_text": "REGRA FICTÍCIA PARA TESTE. Cenário futuro, sem decisão real.",
+    "synthetic": true
+  }
+]
+
